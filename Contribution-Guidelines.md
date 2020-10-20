@@ -8,7 +8,7 @@
 ## Working on the project
 
 - Fork and clone this repository
-- Add the add this repository to upstream
+- Add this repository to upstream
 - Create a branch for the feature you are implementing
 - Start working
 - Make proper commits, with appropriate messages
